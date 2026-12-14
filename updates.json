@@ -8,11 +8,11 @@
     "releaseNotes": "GrowthIntel 2.5.31\n\nWe’re back, improved and stronger.\n\n• Improved app connectivity and automatic recovery.\n• Your existing account, trade history, saved research and settings stay with you.\n• Improved update checks and downloads, including OTA support for version 2.5.24.\n• Improved background learning reliability.\n• Smoother phone controls and scrolling.\n\nOpen the app online to download the OTA update, then background and reopen it to apply. You can also install the new APK over your existing app."
   },
   "ota": {
-    "version": "2.5.31",
-    "url": "https://github.com/sarveshpathak352-ux/GrowthIntel-downloads/releases/download/ota-v2.5.31/bundle-v2.5.31.zip",
-    "checksum": "da8d10fbc5bb0cddddfc5857204cbc8f57df975b9156d53d6217f966924807ff",
-    "size": 849679,
-    "releaseNotes": "GrowthIntel 2.5.31\n\nWe’re back, improved and stronger.\n\n• Improved app connectivity and automatic recovery.\n• Your existing account, trade history, saved research and settings stay with you.\n• Improved update checks and downloads, including OTA support for version 2.5.24.\n• Improved background learning reliability.\n• Smoother phone controls and scrolling.\n\nOpen the app online to download the OTA update, then background and reopen it to apply. You can also install the new APK over your existing app."
+    "version": "2.5.32",
+    "url": "https://github.com/sarveshpathak352-ux/GrowthIntel-downloads/releases/download/ota-v2.5.32/bundle-v2.5.32.zip",
+    "checksum": "4daf0d1e0e5187d4dfdd55dd11e6ccd69634a742ac66fac9256a5cd4adbf8bbe",
+    "size": 847421,
+    "releaseNotes": "GrowthIntel 2.5.32\n\nMore room for your research and chats\n\n• See more of your Nova conversations and research on larger screens.\n• Reach your profile and settings more easily on shorter screens.\n• Explore the updated welcome screen and clearer recovery options when a page fails to load.\n• Biometric unlock stays available in the app and is hidden on the website.\n\nOpen the app online to download the update, then background and reopen it to apply."
   },
-  "updatedAt": "2026-11-01T04:38:34.202Z"
+  "updatedAt": "2026-12-14T15:03:20.977Z"
 }
