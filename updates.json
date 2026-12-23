@@ -8,11 +8,11 @@
     "releaseNotes": "GrowthIntel 2.5.31\n\nWe’re back, improved and stronger.\n\n• Improved app connectivity and automatic recovery.\n• Your existing account, trade history, saved research and settings stay with you.\n• Improved update checks and downloads, including OTA support for version 2.5.24.\n• Improved background learning reliability.\n• Smoother phone controls and scrolling.\n\nOpen the app online to download the OTA update, then background and reopen it to apply. You can also install the new APK over your existing app."
   },
   "ota": {
-    "version": "2.5.33",
-    "url": "https://github.com/sarveshpathak352-ux/GrowthIntel-downloads/releases/download/ota-v2.5.33/bundle-v2.5.33.zip",
-    "checksum": "49a97220e36711791d370b44558ff0066c2294d8334b2c83b3d795d9ed7f00ac",
-    "size": 848553,
-    "releaseNotes": "GrowthIntel 2.5.33\n\nClearer controls across your workspace\n\n• Find the welcome and release buttons on shorter screens.\n• Use a compact header and scroll through admin sections without losing your place.\n• See consistent spacing, tabs and controls across screen sizes.\n\nOpen the app online to download the update, then background and reopen it to apply."
+    "version": "2.5.34",
+    "url": "https://github.com/sarveshpathak352-ux/GrowthIntel-downloads/releases/download/ota-v2.5.34/bundle-v2.5.34.zip",
+    "checksum": "4522cbbfb9de3d0e93356d928dbc51a67583687868a1a278d3592d7a99ad74ae",
+    "size": 845028,
+    "releaseNotes": "BazaarIQ 2.5.34\n\nGrowthIntel is now BazaarIQ. Your sign-in, watchlists and saved research stay the same.\n\nOpen the app online to download the update, then background and reopen it to apply."
   },
-  "updatedAt": "2026-12-15T08:58:59.633Z"
+  "updatedAt": "2026-12-23T11:37:39.218Z"
 }
